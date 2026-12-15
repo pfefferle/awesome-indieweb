@@ -38,8 +38,21 @@ The IndieWeb is a people-focused alternative to the ‘corporate web’.
 
 ## Articles
 
+### English
+
+* [My IndieWeb Journey](https://ohhelloana.blog/my-indieweb-journey/) (Ana Rodrigues / 08-2025)
+* [The indieweb is for everyone](https://werd.io/the-indieweb-is-for-everyone/) (Ben Werdmuller / 01-2024)
+* [POSSE: a better way to post on social networks](https://www.theverge.com/2023/10/23/23928550/posse-posting-activitypub-standard-twitter-tumblr-mastodon) (David Pierce / 10-2023)
+* [Autonomy Online: A Case For The IndieWeb](https://www.smashingmagazine.com/2020/08/autonomy-online-indieweb/) (Ana Rodrigues / 08-2020)
+* [Into the Personal-Website-Verse](https://matthiasott.com/articles/into-the-personal-website-verse) (Matthias Ott / 05-2019)
+* [Webmentions: Enabling Better Communication on the Internet](https://alistapart.com/article/webmentions-enabling-better-communication-on-the-internet/) (Chris Aldrich / 07-2018)
+* [Sending your First Webmention from Scratch](https://aaronparecki.com/2018/06/30/11/your-first-webmention) (Aaron Parecki / 06-2018)
+* [An IndieWeb reader: My new home on the internet](https://aaronparecki.com/2018/04/20/46/indieweb-reader-my-new-home-on-the-internet) (Aaron Parecki / 04-2018)
+* [Indie web building blocks](https://adactio.com/articles/7698) (Jeremy Keith / 10-2014)
+
 ### German
 
+* [Eine POSSE!](https://notiz.blog/2019/09/18/eine-posse/) (Matthias Pfefferle / 09-2019)
 * [INDIEWEB — UNSERE DATEN. UNSER NETZ.](https://web.archive.org/web/20180425043001/http://nueww.de/blog/article/Post/show/indieweb-unsere-daten-unser-netz-96/d9b831d86e233f016654c5f4cf56618d/) (Joschi Kuphal / 02-2016)
 * [Rise of the IndieWeb](https://web.archive.org/web/20201130234618/https://screengui.de/26/indieweb) (Matthias Pfefferle / 03-2015)
 * [indieweb und reclaim social media](https://wirres.net/article/articleview/7046/1/6/) (Felix Schwenzel / 01-2014)
