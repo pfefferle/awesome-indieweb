@@ -182,6 +182,10 @@ The IndieWeb is a people-focused alternative to the ‘corporate web’.
 * [IndieWeb Events](https://events.indieweb.org) - A calendar of upcoming online and in-person events.
 * [IndieWebCamps](https://indieweb.org/IndieWebCamps) - Events to discuss, design and build personal websites together.
 
+### Jekyll
+
+* [rss.chat Reply Manager](https://github.com/thechelsuk/rss-chat-reply-manager-for-jekyll) - Pulls replies to your posts from [rss.chat](https://rss.chat) into a Jekyll site so they can be shown under each post.
+
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
