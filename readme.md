@@ -66,6 +66,7 @@ The IndieWeb is a people-focused alternative to the ‘corporate web’.
 * [Micro.blog](https://micro.blog) - A hosted blogging service and community, with support for your own domain.
 * [Pagecord](https://pagecord.com) ([GitHub](https://github.com/lylo/pagecord)) - A minimal, open source blogging platform, available as a hosted service.
 * [Tanzawa](https://github.com/jamesvandyne/tanzawa) - A blogging system designed for the IndieWeb that focuses on sustainability.
+* [SkyScribe](https://skyscribe.app) - A hosted writing app and website builder that saves your writing in your own Bluesky account, with support for your own domain.
 
 ## Services
 
