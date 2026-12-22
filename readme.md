@@ -65,6 +65,7 @@ The IndieWeb is a people-focused alternative to the ‘corporate web’.
 * [Known](https://withknown.com) ([GitHub](https://github.com/idno/idno)) - A social group platform.
 * [Micro.blog](https://micro.blog) - A hosted blogging service and community, with support for your own domain.
 * [Pagecord](https://pagecord.com) ([GitHub](https://github.com/lylo/pagecord)) - A minimal, open source blogging platform, available as a hosted service.
+* [Rune](https://rune.pub) - A hosted blogging service that writes every post to a public blockchain with onchfs, so posts can be read and verified without the platform. Atom feeds, sitemaps and custom domains.
 * [Tanzawa](https://github.com/jamesvandyne/tanzawa) - A blogging system designed for the IndieWeb that focuses on sustainability.
 
 ## Services
