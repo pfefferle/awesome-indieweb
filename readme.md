@@ -169,6 +169,7 @@ The IndieWeb is a people-focused alternative to the ‘corporate web’.
 * [ooh.directory](https://ooh.directory) - A collection of blogs, sorted by topic.
 * [PersonalSit.es](https://personalsit.es) ([GitHub](https://github.com/xdesro/personalsit.es)) - An open source directory of personal sites that can be filtered by tag.
 * [Search My Site](https://searchmysite.net) ([GitHub](https://github.com/searchmysite/searchmysite.net)) - A search engine for personal websites.
+* [Tamis](https://tamis.blog) - A daily selection of posts from independent blogs, sorted by topic, picked by a language model and readers' votes.
 * [theindex.fyi](https://theindex.fyi) - A directory of IndieWeb and small web directories.
 * [UberBlogr](https://uberblogr.de) - A German-language webring for personal blogs.
 * [Ye Olde Blogroll](https://blogroll.org) - A human-curated list of personal and independent blogs.
